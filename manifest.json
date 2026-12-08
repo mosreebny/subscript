@@ -1,0 +1,61 @@
+{
+  "manifest_version": 2,
+  "name": "Subscript",
+  "version": "1.0.0",
+  "description": "Add inline tags to Reddit usernames using saved lists or public comment activity.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "https://*.reddit.com/*",
+    "https://arctic-shift.photon-reddit.com/*",
+    "alarms",
+    "downloads",
+    "unlimitedStorage"
+  ],
+  "background": {
+    "scripts": [
+      "thread.js",
+      "provider-core.js",
+      "spd-core.js",
+      "profiles.js",
+      "indexer.js",
+      "background.js",
+      "backup.js"
+    ],
+    "persistent": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "reddit-participation@standalone.local",
+      "strict_min_version": "140.0",
+      "update_url": "https://raw.githubusercontent.com/mosreebny/subscript/main/updates.json",
+      "data_collection_permissions": {
+        "required": [
+          "browsingActivity",
+          "websiteContent"
+        ]
+      }
+    }
+  },
+  "browser_action": {
+    "default_title": "Subscript",
+    "default_popup": "index.html"
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.reddit.com/*"
+      ],
+      "js": [
+        "thread.js",
+        "automatic.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

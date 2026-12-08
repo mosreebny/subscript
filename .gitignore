@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.zip
+reddit-history-*.json
+reddit-thread-*.json

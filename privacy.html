@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscript privacy notice</title>
+<main>
+<h1>Subscript privacy notice</h1>
+<p>Subscript is a Firefox extension that displays tags next to Reddit usernames based on saved account profiles or archived public comments.</p>
+<h2>What stays in Firefox</h2>
+<p>Subscript stores account profiles, tag labels and colors, tracked subreddits, scan results, and scan progress in Firefox extension storage. Applying a saved profile compares visible usernames with the saved list on your device.</p>
+<h2>What Subscript sends</h2>
+<ul>
+<li><strong>Subreddit scans and refreshes</strong> send subreddit names and date ranges to <a href="https://github.com/ArthurHeitmann/arctic_shift">Arctic Shift</a> to find archived public comments. Tracked subreddits can refresh automatically while Firefox is open.</li>
+<li><strong>Live gap checks</strong> can send unresolved Reddit usernames visible on a page and tracked subreddit names to Arctic Shift. These checks are off by default and can be turned off in Settings.</li>
+<li><strong>Manual account scans</strong> request thread data from Reddit using the thread ID, then send usernames from the thread and subreddit filters to Arctic Shift.</li>
+</ul>
+<p>Subscript omits sign-in credentials from these requests. Each service receives the request and its connection information directly.</p>
+<p>Firefox checks GitHub for new Subscript versions. GitHub receives the update request and its connection information.</p>
+<h2>Exports and controls</h2>
+<p>Exports are saved as files on your device. Depending on the format, an export can contain usernames, profile names, tag settings, tracked subreddits, scan results, and resume checkpoints. Subscript processes imported files locally.</p>
+<p>Use Settings to manage profiles, turn off live gap checks, and clear scan data. Clearing a scan pauses automatic reimport for the affected subreddit until you refresh it. Delete exported files separately.</p>
+<p>For questions, open an issue in the <a href="https://github.com/mosreebny/subscript/issues">Subscript repository</a>. If submitting a public issue, omit usernames and backup files.</p>
+</main>
+</html>

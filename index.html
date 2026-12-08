@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subscript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="popup-page">
+<main>
+  <header class="popup-header">
+    <span class="spd-mark" aria-hidden="true">S</span>
+    <h1>Subscript</h1>
+    <button id="settings" class="secondary settings-icon" type="button" aria-label="Settings" title="Settings">⚙</button>
+  </header>
+  <section class="popup-profile panel" aria-label="Profiles">
+  <label for="active-profile">Active profile</label>
+  <div class="profile-picker">
+    <select id="active-profile"></select>
+  </div>
+  <div class="actions popup-profile-actions">
+    <button type="button" id="apply-profile" disabled>Apply profile</button>
+    <button type="button" id="create-import-profile" hidden disabled>Create profile from import</button>
+  </div>
+
+  <form id="import-profile-form" hidden>
+    <label for="import-profile-name">Profile name</label>
+    <input id="import-profile-name" maxlength="80" required>
+    <div class="actions">
+      <button type="submit">Create profile</button>
+      <button type="button" class="secondary" id="cancel-import-profile">Cancel</button>
+    </div>
+  </form>
+    <p id="profile-feedback" role="status"></p>
+  </section>
+  <form id="subscriptions" class="panel">
+    <label for="watch">Subreddits to scan</label>
+    <textarea id="watch" rows="3" placeholder="r/Seattle, r/photography" aria-describedby="hint"></textarea>
+    <p id="hint">Separate names with commas or new lines.</p>
+    <label for="days">Import window</label>
+    <div class="import-duration">
+      <select id="days" aria-describedby="import-unit">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="10">10</option>
+        <option value="15" selected>15</option>
+      </select>
+      <span id="import-unit">days</span>
+    </div>
+    <div class="actions">
+      <button type="submit">Scan subreddits</button>
+      <button id="popup-export" class="secondary" type="button">Export scan (.json)</button>
+    </div>
+  </form>
+  <p id="status" role="status"></p>
+</main>
+<script src="profile-controls.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
