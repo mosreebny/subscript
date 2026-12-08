@@ -1,7 +1,13 @@
 {
-  "addons": {
-    "reddit-participation@standalone.local": {
-      "updates": []
-    }
-  }
+    "addons":  {
+                   "reddit-participation@standalone.local":  {
+                                                                 "updates":  [
+                                                                                 {
+                                                                                     "update_hash":  "sha256:bbc444ffc2c2b64c57c25c70349e8a80c5dcab1dcecf6b2b570e80aeefb9f234",
+                                                                                     "version":  "1.0.0",
+                                                                                     "update_link":  "https://github.com/mosreebny/subscript/releases/download/v1.0.0/subscript-1.0.0.xpi"
+                                                                                 }
+                                                                             ]
+                                                             }
+               }
 }
